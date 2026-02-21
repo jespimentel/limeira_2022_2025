@@ -86,4 +86,4 @@ if not df_filtrado.empty:
     st.dataframe(df_filtrado, width='stretch', hide_index=True)
     
 else:
-    st.info("Selecione pelo menos uma 'Natureza Apurada'.")
+    st.info("'Natureza Apurada'não selecinada ou sem dados para exibir.")
